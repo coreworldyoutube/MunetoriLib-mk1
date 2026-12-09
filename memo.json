@@ -34,6 +34,16 @@
     "Conglomerate",
     "Breccia",
     "Chert",
+    "Flint",
+    "Jasper",
+    "Serpentinite",
+    "Peridotite",
+    "Komatiite",
+    "Gossan",
+    "Laterite",
+    "Bauxite",
+    "Regolith",
+
 
     "Sandstone",
     "Red sandstone",
@@ -43,37 +53,45 @@
     "Pink sandstone",
     "Blue sandstone",
     "Brawn sandstone",
-    "white sandstone",
+    "white sandstone"
 
-    "Flint",
-    "Jasper"
-    
+
   ],
+  "dirts" : [
+    "Dirt",
+    "Coarse dirt",
+    "Rooted dirt",
+    "Podzol",
+    "Mycelium",
+    "Humus",
+    "Topsoil",
+    "Subsoil",
+    "Loam",
+    "Mud"
+  ],
+  "clays":[
+    "Clay",
+    "Kaolin",
+    "Kaolinite",
+    "Bentonite",
+    "Ball clay",
+    "Fire clay"
+  ]
+  "sands":[
+    "Sand",
+    "Red sand",
+    "Black sand",
+    "Yellow sand",
+    "Green sand",
+    "Pink sand",
+    "Blue sand",
+    "Brawn sand",
+    "white sand"
+
+    
+  ]
 
 
-  "Serpentinite": "Serpentinite",
-  "Peridotite": "Peridotite",
-  "Komatiite": "Komatiite",
-  "Gossan": "Gossan",
-  "Laterite": "Laterite",
-  "Bauxite": "Bauxite",
-  "Regolith": "Regolith",
-  "Dirt": "Dirt",
-  "CoarseDirt": "Coarse dirt",
-  "RootedDirt": "Rooted dirt",
-  "Podzol": "Podzol",
-  "Mycelium": "Mycelium",
-  "Humus": "Humus",
-  "Topsoil": "Topsoil",
-  "Subsoil": "Subsoil",
-  "Loam": "Loam",
-  "Clay": "Clay",
-  "Kaolin": "Kaolin",
-  "Kaolinite": "Kaolinite",
-  "Bentonite": "Bentonite",
-  "BallClay": "Ball clay",
-  "FireClay": "Fire clay",
-  "Mud": "Mud",
   "Silt": "Silt",
   "Peat": "Peat",
   "Muck": "Muck",
