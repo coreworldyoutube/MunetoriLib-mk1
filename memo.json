@@ -47,7 +47,6 @@
     "Komatiite",
     "Gossan",
     "Laterite",
-    "Bauxite",
     "Regolith",
 
     "Dripstone",
@@ -105,9 +104,6 @@
     "white sand"
 
   ]
-  "ores" : [
-   "Bog iron"
-  ]
   "gravel":[
     "Gravel": "Gravel"
   ]
@@ -119,14 +115,6 @@
     "Prismarine",
     "Dark prismarine",
     "Sea lantern material",
-  ]
-  "mineral":[
-    "Calcite",
-  ]
-  "jem":[
-    "Amethyst",
-
-    
   ]
   "cold":[
     "Ice",
@@ -173,39 +161,47 @@
     "Bamboo",
     "Cork"
   ]
+  "coals":[
+    "Charcoal",
+    "Coal",
+    "Lignite",
+    "Brown coal",
+    "Sub-bituminous coal",
+     "Bituminous coal",
+    "Anthracite",
+    "Coke",
+    "Petroleum coke",
+    "Metallurgical coke",
+  ]
+  "chem":[
+    "Cellulose",
+    "Activated carbon",
+    "Carbon black",
+    "Graphene",
+    "Fullerene",
+    "Carbon nanotube",
+  ]
   "misc":[
     "pulp",
     "Paper",
-    "ash"
+    "ash",
+    "Bort(diamond)",
   ]
-  "fuel":[
-    "Charcoal",
-    "Coal",
+  "ores":[
+    "Lonsdaleite",
+    "Bog iron",
+    "Bauxite",
+    "Gossan"
   ]
-  "chem":[
-    Cellulose",
+    "mineral":[
+      "Calcite",
+      "Graphite",
+  ]
+  "jem":[
+    "Amethyst",
+    "Diamond",
   ]
 
-  
-
-  "Lignite": "Lignite",
-  "BrownCoal": "Brown coal",
-  "SubBituminousCoal": "Sub-bituminous coal",
-  "BituminousCoal": "Bituminous coal",
-  "Anthracite": "Anthracite",
-  "Coke": "Coke",
-  "CoalCoke": "Coal coke",
-  "PetroleumCoke": "Petroleum coke",
-  "MetallurgicalCoke": "Metallurgical coke",
-  "ActivatedCarbon": "Activated carbon",
-  "CarbonBlack": "Carbon black",
-  "Graphite": "Graphite",
-  "Graphene": "Graphene",
-  "Fullerene": "Fullerene",
-  "CarbonNanotube": "Carbon nanotube",
-  "Diamond": "Diamond",
-  "Bort": "Bort",
-  "Lonsdaleite": "Lonsdaleite",
   "NativeCopper": "Native copper",
   "NativeGold": "Native gold",
   "NativeSilver": "Native silver",
