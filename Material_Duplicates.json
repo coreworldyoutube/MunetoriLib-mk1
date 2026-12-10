@@ -1,0 +1,1063 @@
+{
+  "source_file": "memo.json",
+  "source_branch": "main",
+  "source_blob_sha": "9164fb78addd494814ad97d364c544d1949d2c9b",
+  "extracted_occurrences": 1397,
+  "unique_ids": 1321,
+  "duplicate_id_count": 68,
+  "duplicate_extra_occurrences": 76,
+  "duplicates": [
+    {
+      "id": "NativeSulfur",
+      "name": "Native sulfur",
+      "occurrences": [
+        {
+          "line": 337,
+          "name": "Native sulfur"
+        },
+        {
+          "line": 482,
+          "name": "Native sulfur"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Lepidolite",
+      "name": "Lepidolite",
+      "occurrences": [
+        {
+          "line": 450,
+          "name": "Lepidolite"
+        },
+        {
+          "line": 1494,
+          "name": "Lepidolite"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Niter",
+      "name": "Niter",
+      "occurrences": [
+        {
+          "line": 471,
+          "name": "Niter"
+        },
+        {
+          "line": 827,
+          "name": "Niter"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Saltpeter",
+      "name": "Saltpeter",
+      "occurrences": [
+        {
+          "line": 472,
+          "name": "Saltpeter"
+        },
+        {
+          "line": 826,
+          "name": "Saltpeter"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Borax",
+      "name": "Borax",
+      "occurrences": [
+        {
+          "line": 475,
+          "name": "Borax"
+        },
+        {
+          "line": 825,
+          "name": "Borax"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CertusQuartz",
+      "name": "Certus quartz",
+      "occurrences": [
+        {
+          "line": 487,
+          "name": "Certus quartz"
+        },
+        {
+          "line": 1637,
+          "name": "Certus quartz"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ChargedCertusQuartz",
+      "name": "Charged certus quartz",
+      "occurrences": [
+        {
+          "line": 488,
+          "name": "Charged certus quartz"
+        },
+        {
+          "line": 1640,
+          "name": "Charged certus quartz"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Fluix",
+      "name": "Fluix",
+      "occurrences": [
+        {
+          "line": 489,
+          "name": "Fluix"
+        },
+        {
+          "line": 1638,
+          "name": "Fluix"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "RoseQuartz",
+      "name": "Rose quartz",
+      "occurrences": [
+        {
+          "line": 490,
+          "name": "Rose quartz"
+        },
+        {
+          "line": 1270,
+          "name": "Rose quartz"
+        },
+        {
+          "line": 1644,
+          "name": "Rose quartz"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Bloodstone",
+      "name": "Bloodstone",
+      "occurrences": [
+        {
+          "line": 500,
+          "name": "Bloodstone"
+        },
+        {
+          "line": 1303,
+          "name": "Bloodstone"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Zoisite",
+      "name": "Zoisite",
+      "occurrences": [
+        {
+          "line": 537,
+          "name": "Zoisite"
+        },
+        {
+          "line": 1529,
+          "name": "Zoisite"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Olivine",
+      "name": "Olivine",
+      "occurrences": [
+        {
+          "line": 551,
+          "name": "Olivine"
+        },
+        {
+          "line": 1507,
+          "name": "Olivine"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "FluoriteOre",
+      "name": "Fluorite ore",
+      "occurrences": [
+        {
+          "line": 582,
+          "name": "Fluorite ore"
+        },
+        {
+          "line": 1548,
+          "name": "Fluorite ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ApatiteOre",
+      "name": "Apatite ore",
+      "occurrences": [
+        {
+          "line": 583,
+          "name": "Apatite ore"
+        },
+        {
+          "line": 829,
+          "name": "Apatite ore"
+        },
+        {
+          "line": 1549,
+          "name": "Apatite ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CopperNugget",
+      "name": "Copper nugget",
+      "occurrences": [
+        {
+          "line": 594,
+          "name": "Copper nugget"
+        },
+        {
+          "line": 1438,
+          "name": "Copper nugget"
+        },
+        {
+          "line": 1666,
+          "name": "Copper nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "IronNugget",
+      "name": "Iron nugget",
+      "occurrences": [
+        {
+          "line": 595,
+          "name": "Iron nugget"
+        },
+        {
+          "line": 1436,
+          "name": "Iron nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "GoldNugget",
+      "name": "Gold nugget",
+      "occurrences": [
+        {
+          "line": 596,
+          "name": "Gold nugget"
+        },
+        {
+          "line": 1439,
+          "name": "Gold nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "TinNugget",
+      "name": "Tin nugget",
+      "occurrences": [
+        {
+          "line": 597,
+          "name": "Tin nugget"
+        },
+        {
+          "line": 1441,
+          "name": "Tin nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "SilverNugget",
+      "name": "Silver nugget",
+      "occurrences": [
+        {
+          "line": 598,
+          "name": "Silver nugget"
+        },
+        {
+          "line": 1440,
+          "name": "Silver nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "PigIron",
+      "name": "Pig iron",
+      "occurrences": [
+        {
+          "line": 617,
+          "name": "Pig iron"
+        },
+        {
+          "line": 905,
+          "name": "Pig iron"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "WroughtIron",
+      "name": "Wrought iron",
+      "occurrences": [
+        {
+          "line": 618,
+          "name": "Wrought iron"
+        },
+        {
+          "line": 903,
+          "name": "Wrought iron"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CastIron",
+      "name": "Cast iron",
+      "occurrences": [
+        {
+          "line": 619,
+          "name": "Cast iron"
+        },
+        {
+          "line": 904,
+          "name": "Cast iron"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "SiliconWafer",
+      "name": "Silicon wafer",
+      "occurrences": [
+        {
+          "line": 731,
+          "name": "Silicon wafer"
+        },
+        {
+          "line": 1079,
+          "name": "Silicon wafer"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "BoneMeal",
+      "name": "Bone meal",
+      "occurrences": [
+        {
+          "line": 791,
+          "name": "Bone meal"
+        },
+        {
+          "line": 1412,
+          "name": "Bone meal"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "PlantFiber",
+      "name": "Plant fiber",
+      "occurrences": [
+        {
+          "line": 809,
+          "name": "Plant fiber"
+        },
+        {
+          "line": 1420,
+          "name": "Plant fiber"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AceticAcid",
+      "name": "Acetic acid",
+      "occurrences": [
+        {
+          "line": 849,
+          "name": "Acetic acid"
+        },
+        {
+          "line": 1197,
+          "name": "Acetic acid"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Brass",
+      "name": "Brass",
+      "occurrences": [
+        {
+          "line": 878,
+          "name": "Brass"
+        },
+        {
+          "line": 1269,
+          "name": "Brass"
+        },
+        {
+          "line": 1651,
+          "name": "Brass"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "BismuthBronze",
+      "name": "Bismuth bronze",
+      "occurrences": [
+        {
+          "line": 887,
+          "name": "Bismuth bronze"
+        },
+        {
+          "line": 986,
+          "name": "Bismuth bronze"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "BlackBronze",
+      "name": "Black bronze",
+      "occurrences": [
+        {
+          "line": 888,
+          "name": "Black bronze"
+        },
+        {
+          "line": 985,
+          "name": "Black bronze"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "TungstenCarbide",
+      "name": "Tungsten carbide",
+      "occurrences": [
+        {
+          "line": 943,
+          "name": "Tungsten carbide"
+        },
+        {
+          "line": 1157,
+          "name": "Tungsten carbide"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "TitaniumAlloy",
+      "name": "Titanium alloy",
+      "occurrences": [
+        {
+          "line": 964,
+          "name": "Titanium alloy"
+        },
+        {
+          "line": 1022,
+          "name": "Titanium alloy"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Orichalcum",
+      "name": "Orichalcum",
+      "occurrences": [
+        {
+          "line": 1002,
+          "name": "Orichalcum"
+        },
+        {
+          "line": 1585,
+          "name": "Orichalcum"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Terrasteel",
+      "name": "Terrasteel",
+      "occurrences": [
+        {
+          "line": 1003,
+          "name": "Terrasteel"
+        },
+        {
+          "line": 1629,
+          "name": "Terrasteel"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Manasteel",
+      "name": "Manasteel",
+      "occurrences": [
+        {
+          "line": 1004,
+          "name": "Manasteel"
+        },
+        {
+          "line": 1630,
+          "name": "Manasteel"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Elementium",
+      "name": "Elementium",
+      "occurrences": [
+        {
+          "line": 1005,
+          "name": "Elementium"
+        },
+        {
+          "line": 1631,
+          "name": "Elementium"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Livingwood",
+      "name": "Livingwood",
+      "occurrences": [
+        {
+          "line": 1006,
+          "name": "Livingwood"
+        },
+        {
+          "line": 1632,
+          "name": "Livingwood"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Livingrock",
+      "name": "Livingrock",
+      "occurrences": [
+        {
+          "line": 1007,
+          "name": "Livingrock"
+        },
+        {
+          "line": 1633,
+          "name": "Livingrock"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Dreamwood",
+      "name": "Dreamwood",
+      "occurrences": [
+        {
+          "line": 1008,
+          "name": "Dreamwood"
+        },
+        {
+          "line": 1634,
+          "name": "Dreamwood"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "GaiaSpirit",
+      "name": "Gaia spirit",
+      "occurrences": [
+        {
+          "line": 1009,
+          "name": "Gaia spirit"
+        },
+        {
+          "line": 1635,
+          "name": "Gaia spirit"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AndesiteAlloy",
+      "name": "Andesite alloy",
+      "occurrences": [
+        {
+          "line": 1010,
+          "name": "Andesite alloy"
+        },
+        {
+          "line": 1268,
+          "name": "Andesite alloy"
+        },
+        {
+          "line": 1649,
+          "name": "Andesite alloy"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ChromaticCompound",
+      "name": "Chromatic compound",
+      "occurrences": [
+        {
+          "line": 1012,
+          "name": "Chromatic compound"
+        },
+        {
+          "line": 1272,
+          "name": "Chromatic compound"
+        },
+        {
+          "line": 1646,
+          "name": "Chromatic compound"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "RefinedRadiance",
+      "name": "Refined radiance",
+      "occurrences": [
+        {
+          "line": 1013,
+          "name": "Refined radiance"
+        },
+        {
+          "line": 1273,
+          "name": "Refined radiance"
+        },
+        {
+          "line": 1647,
+          "name": "Refined radiance"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ShadowSteel",
+      "name": "Shadow steel",
+      "occurrences": [
+        {
+          "line": 1014,
+          "name": "Shadow steel"
+        },
+        {
+          "line": 1274,
+          "name": "Shadow steel"
+        },
+        {
+          "line": 1648,
+          "name": "Shadow steel"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "FluixDust",
+      "name": "Fluix dust",
+      "occurrences": [
+        {
+          "line": 1070,
+          "name": "Fluix dust"
+        },
+        {
+          "line": 1639,
+          "name": "Fluix dust"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "SkyStone",
+      "name": "Sky stone",
+      "occurrences": [
+        {
+          "line": 1071,
+          "name": "Sky stone"
+        },
+        {
+          "line": 1636,
+          "name": "Sky stone"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Silicon",
+      "name": "Silicon",
+      "occurrences": [
+        {
+          "line": 1077,
+          "name": "Silicon"
+        },
+        {
+          "line": 1361,
+          "name": "Silicon"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "FissileMatter",
+      "name": "Fissile matter",
+      "occurrences": [
+        {
+          "line": 1108,
+          "name": "Fissile matter"
+        },
+        {
+          "line": 1356,
+          "name": "Fissile matter"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "NeodymiumMagnet",
+      "name": "Neodymium magnet",
+      "occurrences": [
+        {
+          "line": 1117,
+          "name": "Neodymium magnet"
+        },
+        {
+          "line": 1483,
+          "name": "Neodymium magnet"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "SamariumCobaltMagnet",
+      "name": "Samarium-cobalt magnet",
+      "occurrences": [
+        {
+          "line": 1118,
+          "name": "Samarium-cobalt magnet"
+        },
+        {
+          "line": 1484,
+          "name": "Samarium-cobalt magnet"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "Beryllium",
+      "name": "Beryllium",
+      "occurrences": [
+        {
+          "line": 1138,
+          "name": "Beryllium"
+        },
+        {
+          "line": 1357,
+          "name": "Beryllium"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "PolishedRoseQuartz",
+      "name": "Polished rose quartz",
+      "occurrences": [
+        {
+          "line": 1271,
+          "name": "Polished rose quartz"
+        },
+        {
+          "line": 1645,
+          "name": "Polished rose quartz"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AerialiteBar",
+      "name": "Aerialite bar",
+      "occurrences": [
+        {
+          "line": 1276,
+          "name": "Aerialite bar"
+        },
+        {
+          "line": 1606,
+          "name": "Aerialite bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AstralOre",
+      "name": "Astral ore",
+      "occurrences": [
+        {
+          "line": 1277,
+          "name": "Astral ore"
+        },
+        {
+          "line": 1560,
+          "name": "Astral ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AstralBar",
+      "name": "Astral bar",
+      "occurrences": [
+        {
+          "line": 1278,
+          "name": "Astral bar"
+        },
+        {
+          "line": 1607,
+          "name": "Astral bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AuricOre",
+      "name": "Auric ore",
+      "occurrences": [
+        {
+          "line": 1279,
+          "name": "Auric ore"
+        },
+        {
+          "line": 1561,
+          "name": "Auric ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "AuricBar",
+      "name": "Auric bar",
+      "occurrences": [
+        {
+          "line": 1280,
+          "name": "Auric bar"
+        },
+        {
+          "line": 1608,
+          "name": "Auric bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CosmiliteBar",
+      "name": "Cosmilite bar",
+      "occurrences": [
+        {
+          "line": 1282,
+          "name": "Cosmilite bar"
+        },
+        {
+          "line": 1609,
+          "name": "Cosmilite bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CryonicOre",
+      "name": "Cryonic ore",
+      "occurrences": [
+        {
+          "line": 1283,
+          "name": "Cryonic ore"
+        },
+        {
+          "line": 1563,
+          "name": "Cryonic ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "CryonicBar",
+      "name": "Cryonic bar",
+      "occurrences": [
+        {
+          "line": 1284,
+          "name": "Cryonic bar"
+        },
+        {
+          "line": 1610,
+          "name": "Cryonic bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "PerennialOre",
+      "name": "Perennial ore",
+      "occurrences": [
+        {
+          "line": 1285,
+          "name": "Perennial ore"
+        },
+        {
+          "line": 1564,
+          "name": "Perennial ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "PerennialBar",
+      "name": "Perennial bar",
+      "occurrences": [
+        {
+          "line": 1286,
+          "name": "Perennial bar"
+        },
+        {
+          "line": 1611,
+          "name": "Perennial bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ScoriaOre",
+      "name": "Scoria ore",
+      "occurrences": [
+        {
+          "line": 1287,
+          "name": "Scoria ore"
+        },
+        {
+          "line": 1565,
+          "name": "Scoria ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ScoriaBar",
+      "name": "Scoria bar",
+      "occurrences": [
+        {
+          "line": 1288,
+          "name": "Scoria bar"
+        },
+        {
+          "line": 1612,
+          "name": "Scoria bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "UelibloomOre",
+      "name": "Uelibloom ore",
+      "occurrences": [
+        {
+          "line": 1289,
+          "name": "Uelibloom ore"
+        },
+        {
+          "line": 1566,
+          "name": "Uelibloom ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "UelibloomBar",
+      "name": "Uelibloom bar",
+      "occurrences": [
+        {
+          "line": 1290,
+          "name": "Uelibloom bar"
+        },
+        {
+          "line": 1613,
+          "name": "Uelibloom bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ShadowspecOre",
+      "name": "Shadowspec ore",
+      "occurrences": [
+        {
+          "line": 1291,
+          "name": "Shadowspec ore"
+        },
+        {
+          "line": 1567,
+          "name": "Shadowspec ore"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ShadowspecBar",
+      "name": "Shadowspec bar",
+      "occurrences": [
+        {
+          "line": 1292,
+          "name": "Shadowspec bar"
+        },
+        {
+          "line": 1614,
+          "name": "Shadowspec bar"
+        }
+      ],
+      "status": "same_name_duplicate"
+    },
+    {
+      "id": "ZincNugget",
+      "name": "Zinc nugget",
+      "occurrences": [
+        {
+          "line": 1443,
+          "name": "Zinc nugget"
+        },
+        {
+          "line": 1668,
+          "name": "Zinc nugget"
+        }
+      ],
+      "status": "same_name_duplicate"
+    }
+  ]
+}
