@@ -1,9 +1,15 @@
 {
-  "Prefix" : [
-    "Cobble",
-    "Mossy",
-    "Crying",
-  
+  "Affix" : [
+    "Cobble_(rocks)",
+    "Mossy_(mossiable)",
+    "Crying_(obsidian)",
+    "_dust",
+    "Budding_(jem)",
+    "pebbe_(rocks)",
+    "(anything)_blocks",
+    "(anything)_ice",
+    "(woods)_plank",
+    "(woods)_chips",
   ],
   "rocks" : [
     "Stone",
@@ -44,6 +50,7 @@
     "Bauxite",
     "Regolith",
 
+    "Dripstone",
 
     "Sandstone",
     "Red sandstone",
@@ -67,7 +74,11 @@
     "Topsoil",
     "Subsoil",
     "Loam",
-    "Mud"
+    "Mud",
+    "Silt",
+    "Peat",
+    "Muck"
+     
   ],
   "clays":[
     "Clay",
@@ -79,6 +90,11 @@
   ]
   "sands":[
     "Sand",
+    "Volcanic sand",
+    "Desert sand",
+    "Quartz sand",
+    "Silica sand",
+    
     "Red sand",
     "Black sand",
     "Yellow sand",
@@ -88,94 +104,90 @@
     "Brawn sand",
     "white sand"
 
+  ]
+  "ores" : [
+   "Bog iron"
+  ]
+  "gravel":[
+    "Gravel": "Gravel"
+  ]
+  "minecraft_rock":[
+    "Netherrack",
+    "End stone",
+    "Blackstone",
+    "Deepslate",
+    "Prismarine",
+    "Dark prismarine",
+    "Sea lantern material",
+  ]
+  "mineral":[
+    "Calcite",
+  ]
+  "jem":[
+    "Amethyst",
+
     
   ]
+  "cold":[
+    "Ice",
+    "Packed ice",
+    "Blue ice",
+    "Snow",
+    "Sleet",
+    "Permafrost",
+    "Methane ice",
+    "DryIce": "Dry ice"
+  ]
+  "wood":[
+    "Wood",
+    "Oak",
+    "Spruce",
+    "Birch",
+    "Jungle",
+    "Acacia",
+    "Dark oak",
+    "Mangrove",
+    "Cherry",
+    "Pale oak",
+    "Pine",
+    "Cedar",
+    "Fir",
+    "Maple",
+    "Walnut",
+    "Mahogany",
+    "Teak",
+    "Ebony",
+    "Willow",
+    "Ash",
+    "Elm",
+    "Beech",
+    "Hickory",
+    "Rose",
+    "Cork",
 
+    "Sawdust",
+    "Musa basjoo"
 
-  "Silt": "Silt",
-  "Peat": "Peat",
-  "Muck": "Muck",
-  "BogIron": "Bog iron",
-  "Sand": "Sand",
-  "WhiteSand": "White sand",
-  "RedSand": "Red sand",
-  "BlackSand": "Black sand",
-  "SilicaSand": "Silica sand",
-  "QuartzSand": "Quartz sand",
-  "DesertSand": "Desert sand",
-  "VolcanicSand": "Volcanic sand",
-  "Gravel": "Gravel",
-  "FlintGravel": "Flint gravel",
-  "RiverGravel": "River gravel",
-  "CrushedStone": "Crushed stone",
-  "StoneDust": "Stone dust",
-  "RockDust": "Rock dust",
-  "LimestoneDust": "Limestone dust",
-  "BasaltDust": "Basalt dust",
-  "GraniteDust": "Granite dust",
-  "DioriteDust": "Diorite dust",
-  "AndesiteDust": "Andesite dust",
-  "MarbleDust": "Marble dust",
-  "ObsidianDust": "Obsidian dust",
-  "Netherrack": "Netherrack",
-  "EndStone": "End stone",
-  "Blackstone": "Blackstone",
-  "Deepslate": "Deepslate",
-  "Calcite": "Calcite",
-  "Dripstone": "Dripstone",
-  "TuffDust": "Tuff dust",
-  "Amethyst": "Amethyst",
-  "BuddingAmethyst": "Budding amethyst",
-  "Prismarine": "Prismarine",
-  "DarkPrismarine": "Dark prismarine",
-  "SeaLanternMaterial": "Sea lantern material",
-  "Ice": "Ice",
-  "PackedIce": "Packed ice",
-  "BlueIce": "Blue ice",
-  "Snow": "Snow",
-  "SnowBlock": "Snow block",
-  "Sleet": "Sleet",
-  "Permafrost": "Permafrost",
-  "WaterIce": "Water ice",
-  "MethaneIce": "Methane ice",
-  "DryIce": "Dry ice",
-  "Wood": "Wood",
-  "OakWood": "Oak wood",
-  "SpruceWood": "Spruce wood",
-  "BirchWood": "Birch wood",
-  "JungleWood": "Jungle wood",
-  "AcaciaWood": "Acacia wood",
-  "DarkOakWood": "Dark oak wood",
-  "MangroveWood": "Mangrove wood",
-  "CherryWood": "Cherry wood",
-  "PaleOakWood": "Pale oak wood",
-  "PineWood": "Pine wood",
-  "CedarWood": "Cedar wood",
-  "FirWood": "Fir wood",
-  "MapleWood": "Maple wood",
-  "WalnutWood": "Walnut wood",
-  "Mahogany": "Mahogany",
-  "TeakWood": "Teak wood",
-  "EbonyWood": "Ebony wood",
-  "WillowWood": "Willow wood",
-  "AshWood": "Ash wood",
-  "ElmWood": "Elm wood",
-  "BeechWood": "Beech wood",
-  "HickoryWood": "Hickory wood",
-  "Rosewood": "Rosewood",
-  "Bamboo": "Bamboo",
-  "Cork": "Cork",
-  "WoodPlank": "Wood plank",
-  "WoodChip": "Wood chips",
-  "Sawdust": "Sawdust",
-  "WoodPulp": "Wood pulp",
-  "Cellulose": "Cellulose",
-  "Paper": "Paper",
-  "Pulp": "Pulp",
-  "WoodAsh": "Wood ash",
-  "Charcoal": "Charcoal",
-  "Ash": "Ash",
-  "Coal": "Coal",
+  ]
+  "plant":[
+    "Bamboo",
+    "Cork"
+  ]
+  "misc":[
+    "pulp",
+    "Paper",
+    "ash"
+  ]
+  "fuel":[
+    "Charcoal",
+    "Coal",
+  ]
+  "chem":[
+    Cellulose",
+  ]
+
+  
+
   "Lignite": "Lignite",
   "BrownCoal": "Brown coal",
   "SubBituminousCoal": "Sub-bituminous coal",
