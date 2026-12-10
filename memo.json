@@ -317,6 +317,10 @@
     "mineral":[
       "Calcite",
       "Graphite",
+      "Monazite",
+      "Bastnasite",
+      "Rutile",
+      "Ilmenite",
   ]
   "jem":[
     "Amethyst",
@@ -554,42 +558,13 @@
   "AmethystShard": "Amethyst shard",
   "RubyShard": "Ruby shard",
   "SapphireShard": "Sapphire shard",
+
+    "Rare earth ore",
+
   ]
- 
   
 
 
-
-  
-  "CopperOre": "Copper ore",
-  "IronOre": "Iron ore",
-  "GoldOre": "Gold ore",
-  "SilverOre": "Silver ore",
-  "TinOre": "Tin ore",
-  "LeadOre": "Lead ore",
-  "ZincOre": "Zinc ore",
-  "NickelOre": "Nickel ore",
-  "CobaltOre": "Cobalt ore",
-  "AluminiumOre": "Aluminium ore",
-  "BauxiteOre": "Bauxite ore",
-  "UraniumOre": "Uranium ore",
-  "ThoriumOre": "Thorium ore",
-  "PlatinumOre": "Platinum ore",
-  "OsmiumOre": "Osmium ore",
-  "IridiumOre": "Iridium ore",
-  "TungstenOre": "Tungsten ore",
-  "MolybdenumOre": "Molybdenum ore",
-  "ChromiumOre": "Chromium ore",
-  "ManganeseOre": "Manganese ore",
-  "TitaniumOre": "Titanium ore",
-  "VanadiumOre": "Vanadium ore",
-  "LithiumOre": "Lithium ore",
-  "BerylliumOre": "Beryllium ore",
-  "RareEarthOre": "Rare earth ore",
-  "MonaziteOre": "Monazite ore",
-  "BastnasiteOre": "Bastnasite ore",
-  "RutileOre": "Rutile ore",
-  "IlmeniteOre": "Ilmenite ore",
   "CassiteriteOre": "Cassiterite ore",
   "GalenaOre": "Galena ore",
   "SphaleriteOre": "Sphalerite ore",
